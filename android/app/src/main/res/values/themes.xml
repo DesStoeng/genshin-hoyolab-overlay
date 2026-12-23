@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.HoYoLABOverlay" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#0F141B</item>
+        <item name="android:navigationBarColor">#0F141B</item>
+    </style>
+</resources>

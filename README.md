@@ -3,7 +3,7 @@
 [![Release](https://img.shields.io/github/v/release/DesStoeng/genshin-hoyolab-overlay?style=for-the-badge&color=2563eb)](https://github.com/DesStoeng/genshin-hoyolab-overlay/releases)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/SKjZYumAUu)
 [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/pecpakin)
-[![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=for-the-badge)](https://github.com/DesStoeng/genshin-hoyolab-overlay/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Android-blue?style=for-the-badge)](https://github.com/DesStoeng/genshin-hoyolab-overlay/releases)
 
 A transparent, lightweight in-game overlay for the official HoYoLAB interactive map. Built so you can track chests, Oculi, and quest routes directly on top of Genshin Impact without needing a second monitor or constantly Alt-Tabbing.
 
@@ -63,9 +63,9 @@ Press F8 anytime to switch into windowed mode for easy first-time login, adjusti
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Quick Start (Windows)
 
-1. Download the latest `.zip` from [Releases](https://github.com/DesStoeng/genshin-hoyolab-overlay/releases).
+1. Download the latest Windows `.zip` from [Releases](https://github.com/DesStoeng/genshin-hoyolab-overlay/releases).
 2. Extract the folder anywhere on your PC and run `Genshin HoYoLAB Overlay.exe`.
 3. **First-time Login**:
    - Press **`F8`** to open Setup Mode.
@@ -76,6 +76,25 @@ Press F8 anytime to switch into windowed mode for easy first-time login, adjusti
    - Press **`F9`** whenever you want to mark pins or move the map.
    - Press **`F9`** again to jump right back into gameplay.
    - Press **`F7`** anytime to hide the overlay.
+
+---
+
+## 📱 Android Edition
+
+Want to use the overlay on Android? We now have a native Android version (`android/`) built with a transparent floating WebView and the same Dark Ocean Filter!
+
+### Android Features
+- **Floating Map Bubble (`🗺️`)**: Tap anytime to expand or minimize the map while playing Genshin Impact.
+- **Dark Ocean Filter & Opacity**: Same transparent ocean filter as the Windows version, with a quick `100% / 75% / 50% / 25% / 0%` opacity toggle.
+- **Touch-Through (`Lock`) Mode**: Lock the map so your taps pass straight through to Genshin Impact — tap the floating `🔓` bubble whenever you want to unlock and mark pins again.
+- **Draggable & Resizable**: Drag the top bar to move the overlay anywhere, or tap `Size` to switch between Medium, Large, and Compact.
+- **Official HoYoLAB Cloud Sync**: Log into your HoYoverse account inside the overlay to sync your pins across PC and mobile.
+
+### How to Install on Android
+1. Download the `.apk` from [Releases](https://github.com/DesStoeng/genshin-hoyolab-overlay/releases) (or from the latest [GitHub Actions](https://github.com/DesStoeng/genshin-hoyolab-overlay/actions) build).
+2. Install the APK on your Android device (Android 8.0+).
+3. Open **HoYoLAB Map Overlay**, grant the **"Display over other apps"** permission, and tap **Launch Floating Map Overlay**.
+4. Open Genshin Impact and start exploring!
 
 ---
 
